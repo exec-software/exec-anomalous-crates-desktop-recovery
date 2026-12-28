@@ -13,8 +13,8 @@ path = "src/lib.rs"
 
 [dependencies]
 anomalous-desktop-scene.workspace = true
-anomalous-desktop-service = { path = "../anomalous-desktop-service" }
-anomalous-desktop-transport = { path = "../anomalous-desktop-transport", features = ["service_adapter"] }
+anomalous-desktop-service = { path = "../desktop-service" }
+anomalous-desktop-transport = { path = "../desktop-transport", features = ["service_adapter"] }
 
 [dev-dependencies]
-anomalous-desktop-renderer = { path = "../anomalous-desktop-renderer", features = ["transport"] }
+anomalous-desktop-renderer = { path = "../desktop-renderer", features = ["transport"] }
